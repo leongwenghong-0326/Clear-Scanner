@@ -1,0 +1,35 @@
+# User scanned documents, OCR data & private library storage
+storage/*
+!storage/.gitkeep
+!storage/pages/
+storage/pages/*
+!storage/pages/.gitkeep
+
+# Backup archives & exported private files
+*.zip
+*.pdf
+*.jpg
+*.jpeg
+*.png
+!docs/screenshots/*.png
+
+# Environment & local secrets
+.env
+.env.*
+config/local.php
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+node_modules/
