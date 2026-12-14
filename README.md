@@ -133,5 +133,3 @@ Open **Backup & Restore** from the left sidebar:
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
-#   C l e a r - S c a n n e r  
- 
